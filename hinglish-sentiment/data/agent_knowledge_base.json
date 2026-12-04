@@ -1,0 +1,445 @@
+{
+  "version": "1.0",
+  "last_updated": "2026-10-16T14:59:57.229811",
+  "stats": {
+    "total_episodes": 12,
+    "total_slang": 40,
+    "user_corrected_count": 6
+  },
+  "episodes": [
+    {
+      "id": "b5354d39",
+      "raw_text": "movie ekdum mast thi paisa vasool",
+      "cleaned_text": "movie ekdum mast thi paisa vasool",
+      "label": "positive",
+      "confidence": 0.95,
+      "source": "bootstrap",
+      "notes": "Clear positive with strong Hindi idioms",
+      "timestamp": "2026-10-13T18:23:54.604277",
+      "language_breakdown": {
+        "english_ratio": 0.167,
+        "hindi_ratio": 0.167,
+        "mixed_or_slang_ratio": 0.667,
+        "total_words": 6
+      }
+    },
+    {
+      "id": "743e8f37",
+      "raw_text": "service bahut slow thi mood kharab ho gaya",
+      "cleaned_text": "service bahut slow thi mood kharab ho gaya",
+      "label": "negative",
+      "confidence": 0.95,
+      "source": "bootstrap",
+      "notes": "Negative service complaint with Hindi idiom",
+      "timestamp": "2026-10-13T18:23:54.604317",
+      "language_breakdown": {
+        "english_ratio": 0.25,
+        "hindi_ratio": 0.375,
+        "mixed_or_slang_ratio": 0.375,
+        "total_words": 8
+      }
+    },
+    {
+      "id": "dc6e97d1",
+      "raw_text": "product theek thaak hai kuch khas nahi",
+      "cleaned_text": "product theek thaak hai kuch khas nahi",
+      "label": "neutral",
+      "confidence": 0.9,
+      "source": "bootstrap",
+      "notes": "Ambivalent so-so neutral review",
+      "timestamp": "2026-10-13T18:23:54.604346",
+      "language_breakdown": {
+        "english_ratio": 0.0,
+        "hindi_ratio": 0.429,
+        "mixed_or_slang_ratio": 0.571,
+        "total_words": 7
+      }
+    },
+    {
+      "id": "abeecb1c",
+      "raw_text": "bhai camera zabardast hai but battery bekar hai",
+      "cleaned_text": "bhai camera zabardast hai but battery bekar hai",
+      "label": "neutral",
+      "confidence": 0.8,
+      "source": "bootstrap",
+      "notes": "Mixed positive camera and negative battery canceling out",
+      "timestamp": "2026-10-13T18:23:54.604376",
+      "language_breakdown": {
+        "english_ratio": 0.375,
+        "hindi_ratio": 0.375,
+        "mixed_or_slang_ratio": 0.25,
+        "total_words": 8
+      }
+    },
+    {
+      "id": "cc1eb784",
+      "raw_text": "ye update bilkul bakwas aur chindi nikla",
+      "cleaned_text": "ye update bilkul bakwas aur chindi nikla",
+      "label": "negative",
+      "confidence": 0.95,
+      "source": "bootstrap",
+      "notes": "Heavy slang negative review",
+      "timestamp": "2026-10-13T18:23:54.604401",
+      "language_breakdown": {
+        "english_ratio": 0.143,
+        "hindi_ratio": 0.286,
+        "mixed_or_slang_ratio": 0.571,
+        "total_words": 7
+      }
+    },
+    {
+      "id": "b0379930",
+      "raw_text": "superb quality maza aa gaya yaar",
+      "cleaned_text": "superb quality maza aa gaya yaar",
+      "label": "positive",
+      "confidence": 0.95,
+      "source": "bootstrap",
+      "notes": "Positive excitement",
+      "timestamp": "2026-10-13T18:23:54.604423",
+      "language_breakdown": {
+        "english_ratio": 0.167,
+        "hindi_ratio": 0.333,
+        "mixed_or_slang_ratio": 0.5,
+        "total_words": 6
+      }
+    },
+    {
+      "id": "0b98ba86",
+      "raw_text": "Movie Dekhne me bhot khushi huiii",
+      "cleaned_text": "movie dekhne me bhot khushi huii",
+      "label": "positive",
+      "confidence": 0.98,
+      "source": "user_corrected",
+      "notes": "Supervised override from neutral to positive",
+      "timestamp": "2026-10-15T19:41:35.473630",
+      "language_breakdown": {
+        "english_ratio": 0.333,
+        "hindi_ratio": 0.167,
+        "mixed_or_slang_ratio": 0.5,
+        "total_words": 6
+      }
+    },
+    {
+      "id": "2a2feba0",
+      "raw_text": "Movie bhot buri thi \n",
+      "cleaned_text": "movie bhot buri thi",
+      "label": "negative",
+      "confidence": 0.98,
+      "source": "user_corrected",
+      "notes": "Supervised override from positive to negative",
+      "timestamp": "2026-10-15T19:51:44.130134",
+      "language_breakdown": {
+        "english_ratio": 0.25,
+        "hindi_ratio": 0.25,
+        "mixed_or_slang_ratio": 0.5,
+        "total_words": 4
+      }
+    },
+    {
+      "id": "8c39a042",
+      "raw_text": "chawal bnane padenge ",
+      "cleaned_text": "chawal bnane padenge",
+      "label": "neutral",
+      "confidence": 0.98,
+      "source": "user_corrected",
+      "notes": "Supervised override from positive to neutral",
+      "timestamp": "2026-10-15T19:56:39.109751",
+      "language_breakdown": {
+        "english_ratio": 0.0,
+        "hindi_ratio": 0.0,
+        "mixed_or_slang_ratio": 1.0,
+        "total_words": 3
+      }
+    },
+    {
+      "id": "cee26009",
+      "raw_text": "Ye phone bahut kharab hai.",
+      "cleaned_text": "ye phone bahut kharab hai.",
+      "label": "negative",
+      "confidence": 0.98,
+      "source": "user_corrected",
+      "notes": "Supervised override from neutral to negative",
+      "timestamp": "2026-10-15T20:01:32.435935",
+      "language_breakdown": {
+        "english_ratio": 0.2,
+        "hindi_ratio": 0.6,
+        "mixed_or_slang_ratio": 0.2,
+        "total_words": 5
+      }
+    },
+    {
+      "id": "4655dba7",
+      "raw_text": "Mera internet bahut slow chal raha hai.",
+      "cleaned_text": "mera internet bahut slow chal raha hai.",
+      "label": "negative",
+      "confidence": 0.98,
+      "source": "user_corrected",
+      "notes": "Supervised override from neutral to negative",
+      "timestamp": "2026-10-15T20:02:26.588252",
+      "language_breakdown": {
+        "english_ratio": 0.143,
+        "hindi_ratio": 0.571,
+        "mixed_or_slang_ratio": 0.286,
+        "total_words": 7
+      }
+    },
+    {
+      "id": "3f0207d1",
+      "raw_text": "Aaj nhi aunga ",
+      "cleaned_text": "aaj nhi aunga",
+      "label": "negative",
+      "confidence": 0.98,
+      "source": "user_corrected",
+      "notes": "Nhi=Negative",
+      "timestamp": "2026-10-16T14:59:57.229686",
+      "language_breakdown": {
+        "english_ratio": 0.0,
+        "hindi_ratio": 0.0,
+        "mixed_or_slang_ratio": 1.0,
+        "total_words": 3
+      }
+    }
+  ],
+  "slang_lexicon": [
+    {
+      "phrase": "jhakkas",
+      "label": "positive",
+      "weight": 0.85,
+      "notes": "Bambaiya slang for fantastic/awesome"
+    },
+    {
+      "phrase": "mast",
+      "label": "positive",
+      "weight": 0.8,
+      "notes": "Colloquial for great, fun, or lovely"
+    },
+    {
+      "phrase": "paisa vasool",
+      "label": "positive",
+      "weight": 0.9,
+      "notes": "Full value for money, highly positive"
+    },
+    {
+      "phrase": "faadu",
+      "label": "positive",
+      "weight": 0.85,
+      "notes": "Slang for mind-blowing or exceptional"
+    },
+    {
+      "phrase": "lajawab",
+      "label": "positive",
+      "weight": 0.8,
+      "notes": "Incomparable / superb"
+    },
+    {
+      "phrase": "zabardast",
+      "label": "positive",
+      "weight": 0.8,
+      "notes": "Tremendous / fantastic"
+    },
+    {
+      "phrase": "badiya",
+      "label": "positive",
+      "weight": 0.8,
+      "notes": "Colloquial for very good / great"
+    },
+    {
+      "phrase": "shandar",
+      "label": "positive",
+      "weight": 0.85,
+      "notes": "Magnificent / splendid"
+    },
+    {
+      "phrase": "ekdum first class",
+      "label": "positive",
+      "weight": 0.85,
+      "notes": "Top-tier quality"
+    },
+    {
+      "phrase": "lit",
+      "label": "positive",
+      "weight": 0.75,
+      "notes": "Gen-Z slang for exciting/excellent"
+    },
+    {
+      "phrase": "wah",
+      "label": "positive",
+      "weight": 0.75,
+      "notes": "Exclamation of praise / appreciation"
+    },
+    {
+      "phrase": "wahh",
+      "label": "positive",
+      "weight": 0.75,
+      "notes": "Exclamation of delight / praise"
+    },
+    {
+      "phrase": "blessed",
+      "label": "positive",
+      "weight": 0.8,
+      "notes": "Gratitude / positive wish"
+    },
+    {
+      "phrase": "gud",
+      "label": "positive",
+      "weight": 0.75,
+      "notes": "Short for good"
+    },
+    {
+      "phrase": "awesome",
+      "label": "positive",
+      "weight": 0.85,
+      "notes": "Highly positive"
+    },
+    {
+      "phrase": "congrats",
+      "label": "positive",
+      "weight": 0.8,
+      "notes": "Congratulatory positive"
+    },
+    {
+      "phrase": "mubarak",
+      "label": "positive",
+      "weight": 0.85,
+      "notes": "Congratulations / auspicious"
+    },
+    {
+      "phrase": "bakwas",
+      "label": "negative",
+      "weight": 0.85,
+      "notes": "Nonsense, rubbish, or trash"
+    },
+    {
+      "phrase": "chindi",
+      "label": "negative",
+      "weight": 0.75,
+      "notes": "Cheap, stingy, or substandard quality"
+    },
+    {
+      "phrase": "ghanta",
+      "label": "negative",
+      "weight": 0.8,
+      "notes": "Sarcastic negation / worthless"
+    },
+    {
+      "phrase": "tatti",
+      "label": "negative",
+      "weight": 0.9,
+      "notes": "Vulgar colloquial for terrible/disgusting"
+    },
+    {
+      "phrase": "bekar",
+      "label": "negative",
+      "weight": 0.75,
+      "notes": "Useless, poor quality, or ruined"
+    },
+    {
+      "phrase": "ganda",
+      "label": "negative",
+      "weight": 0.7,
+      "notes": "Bad, dirty, or unpleasant"
+    },
+    {
+      "phrase": "mood kharab",
+      "label": "negative",
+      "weight": 0.8,
+      "notes": "Ruined mood / frustrating"
+    },
+    {
+      "phrase": "paisa barbad",
+      "label": "negative",
+      "weight": 0.9,
+      "notes": "Complete waste of money"
+    },
+    {
+      "phrase": "bogus",
+      "label": "negative",
+      "weight": 0.75,
+      "notes": "Fake or awful"
+    },
+    {
+      "phrase": "kamina",
+      "label": "negative",
+      "weight": 0.85,
+      "notes": "Derogatory insult / despicable"
+    },
+    {
+      "phrase": "kutta",
+      "label": "negative",
+      "weight": 0.85,
+      "notes": "Derogatory insult"
+    },
+    {
+      "phrase": "kutto",
+      "label": "negative",
+      "weight": 0.85,
+      "notes": "Derogatory plural insult"
+    },
+    {
+      "phrase": "sale",
+      "label": "negative",
+      "weight": 0.75,
+      "notes": "Colloquial aggressive pejorative"
+    },
+    {
+      "phrase": "chor",
+      "label": "negative",
+      "weight": 0.85,
+      "notes": "Thief / corrupt"
+    },
+    {
+      "phrase": "fake",
+      "label": "negative",
+      "weight": 0.8,
+      "notes": "Inauthentic / deceitful"
+    },
+    {
+      "phrase": "ghatiya",
+      "label": "negative",
+      "weight": 0.85,
+      "notes": "Low grade / terrible quality"
+    },
+    {
+      "phrase": "hate",
+      "label": "negative",
+      "weight": 0.85,
+      "notes": "Strong aversion"
+    },
+    {
+      "phrase": "chutiya",
+      "label": "negative",
+      "weight": 0.9,
+      "notes": "Strong vulgar insult"
+    },
+    {
+      "phrase": "timepass",
+      "label": "neutral",
+      "weight": 0.65,
+      "notes": "Average casual entertainment, neither good nor bad"
+    },
+    {
+      "phrase": "theek thaak",
+      "label": "neutral",
+      "weight": 0.75,
+      "notes": "Mediocre / so-so / passable"
+    },
+    {
+      "phrase": "kaam chalau",
+      "label": "neutral",
+      "weight": 0.7,
+      "notes": "Bare minimum functional, mediocre"
+    },
+    {
+      "phrase": "average",
+      "label": "neutral",
+      "weight": 0.6,
+      "notes": "Ordinary / standard"
+    },
+    {
+      "phrase": "normal",
+      "label": "neutral",
+      "weight": 0.5,
+      "notes": "Normal / baseline expectation"
+    }
+  ]
+}
